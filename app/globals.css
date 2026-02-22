@@ -24,3 +24,6 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.markdown-container ul { list-style-type: disc; margin-left: 1.5rem; }
+.markdown-container ol { list-style-type: decimal; margin-left: 1.5rem; }
