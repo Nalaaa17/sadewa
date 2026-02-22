@@ -5,7 +5,7 @@ export const metadata = {
   description: "Asisten AI resmi desa",
 };
 
-export default function RootLayout({ children }) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="id">
       {/* Kita gunakan font sans standar agar tidak error lagi */}
